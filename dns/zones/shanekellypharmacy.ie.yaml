@@ -1,17 +1,19 @@
 ---
 # Desired state for shanekellypharmacy.ie.
-# Mirrors live Netlify/NS1 DNS records (captured 12 Dec 2026).
+# Website only: no MX, SPF, or DMARC records exist on this domain.
+# Apex and www point at GitHub Pages. Canonical host is www.
+# Future DNS changes go through a push to main and dns-production approval.
 
 '':
-  ttl: 120
+  ttl: 300
   type: A
   values:
-    - 35.157.26.135
-    - 63.176.8.218
+    - 185.199.108.153
+    - 185.199.109.153
+    - 185.199.110.153
+    - 185.199.111.153
 
 www:
-  ttl: 120
-  type: A
-  values:
-    - 35.157.26.135
-    - 63.176.8.218
+  ttl: 300
+  type: CNAME
+  value: earthwiseireland.github.io.
