@@ -1,0 +1,18 @@
+---
+providers:
+  config:
+    class: octodns.provider.yaml.YamlProvider
+    directory: ./zones
+    enforce_order: true
+
+  cloudflare:
+    class: octodns_cloudflare.CloudflareProvider
+    token: env/CLOUDFLARE_API_TOKEN
+    pagerules: false
+
+zones:
+  shanekellypharmacy.ie.:
+    sources:
+      - config
+    targets:
+      - cloudflare

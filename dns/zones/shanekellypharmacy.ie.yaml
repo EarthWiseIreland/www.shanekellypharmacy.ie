@@ -1,0 +1,17 @@
+---
+# Desired state for shanekellypharmacy.ie.
+# Mirrors live Netlify/NS1 DNS records (captured 12 Dec 2026).
+
+'':
+  ttl: 120
+  type: A
+  values:
+    - 35.157.26.135
+    - 63.176.8.218
+
+www:
+  ttl: 120
+  type: A
+  values:
+    - 35.157.26.135
+    - 63.176.8.218
